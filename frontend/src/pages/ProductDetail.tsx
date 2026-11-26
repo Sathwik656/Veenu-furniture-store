@@ -81,29 +81,19 @@ export default function ProductDetail() {
               {/* CTAs */}
               <div className="mt-10 flex flex-col gap-4 sm:flex-row">
                 <a
-                  href={SITE.whatsapp(`Hello Veenu Furnitures! I'm interested in the "${product.name}" (₹${product.price.toLocaleString('en-IN')}). Could you share more details?`)}
+                  href={product.link}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-primary flex-1"
                 >
-                  <FaWhatsapp className="w-4 h-4" />
-                  Enquire Now
+                  <ExternalLink className="w-4 h-4" />
+                  Order Now
                 </a>
                 <a href={SITE.phoneHref} className="btn-outline flex-1">
                   <Phone className="w-4 h-4" />
                   Call Now
                 </a>
               </div>
-
-              <a
-                href={product.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-6 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-brand-500 hover:text-brand-600 transition-colors"
-              >
-                Also available on Flipkart
-                <ExternalLink className="w-3.5 h-3.5" />
-              </a>
 
               <p className="mt-8 flex items-center gap-2 border-t border-brand-200 pt-6 text-sm text-brand-800/70">
                 <BadgeCheck className="w-4 h-4 text-brand-500" />
